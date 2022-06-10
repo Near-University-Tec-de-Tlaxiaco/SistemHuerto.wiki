@@ -16,4 +16,4 @@
 > > > ### SEMESTRE: Sexto  
 > >
 
-> > > ####  Heroica Ciudad de Tlaxiaco, Oaxaca, a 10 de Enero del 2022
+> > > ####  Heroica Ciudad de Tlaxiaco, Oaxaca, a 10 de Junio del 2022
