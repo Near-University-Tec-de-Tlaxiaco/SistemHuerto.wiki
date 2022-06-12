@@ -24,4 +24,14 @@
 
 ## [Matriz de rastreabilidad  objetivos / requisitos](https://github.com/Near-University-Tec-de-Tlaxiaco/SistemHuerto/wiki/Matriz-de-rastreabilidad-objetivos--requisitos)
 
-## [**Documento de Arquitectura**]
+## **Documento de Arquitectura**
+
+## [Diagrama de clase](https://github.com/Near-University-Tec-de-Tlaxiaco/SistemHuerto/wiki)
+
+## [Diseño de maqueta](https://github.com/Near-University-Tec-de-Tlaxiaco/SistemHuerto/wiki)
+
+## [Codeification of contract](https://github.com/Near-University-Tec-de-Tlaxiaco/SistemHuerto/wiki)
+
+## [Pruebas](https://github.com/Near-University-Tec-de-Tlaxiaco/SistemHuerto/wiki)
+
+## [Conclusion](https://github.com/Near-University-Tec-de-Tlaxiaco/SistemHuerto/wiki)
