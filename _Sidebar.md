@@ -15,6 +15,7 @@
 ## [Catalogó de requisitos ](https://github.com/Near-University-Tec-de-Tlaxiaco/SistemHuerto/wiki/Cat%C3%A1logo-de-requisitos-del-sistema.)
 
 > ## [Requisitos de almacenamiento de información](https://github.com/Near-University-Tec-de-Tlaxiaco/SistemHuerto/wiki/Requisitos-de-Almacenamiento-de-informaci%C3%B3n)
+
 > ## [Requisitos funcionales ](https://github.com/Near-University-Tec-de-Tlaxiaco/SistemHuerto/wiki/Requisitos-funcionales)
 > > ## [Diagramas de casos de usos](https://github.com/Near-University-Tec-de-Tlaxiaco/SistemHuerto/wiki/Diagramas-de-casos-de-usos)
 > > ## [Definición de actores ](https://github.com/Near-University-Tec-de-Tlaxiaco/SistemHuerto/wiki/Definici%C3%B3n-de-actores)
@@ -22,3 +23,5 @@
 > ## [Requisitos no funcionales](https://github.com/Near-University-Tec-de-Tlaxiaco/SistemHuerto/wiki/Requisitos-no-funcionales)
 
 ## [Matriz de rastreabilidad  objetivos / requisitos](https://github.com/Near-University-Tec-de-Tlaxiaco/SistemHuerto/wiki/Matriz-de-rastreabilidad-objetivos--requisitos)
+
+## [**Documento de Arquitectura**]
