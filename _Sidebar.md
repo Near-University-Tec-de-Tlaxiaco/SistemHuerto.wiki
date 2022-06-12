@@ -28,10 +28,10 @@
 
 ## [Diagrama de clase](https://github.com/Near-University-Tec-de-Tlaxiaco/SistemHuerto/wiki/Diagrama-de-Clases)
 
-## [Diseño de maqueta](https://github.com/Near-University-Tec-de-Tlaxiaco/SistemHuerto/wiki)
+## [Diseño de maqueta](https://github.com/Near-University-Tec-de-Tlaxiaco/SistemHuerto/wiki/Diseño-de-Maqueta)
 
-## [Codeification of contract](https://github.com/Near-University-Tec-de-Tlaxiaco/SistemHuerto/wiki)
+## [Codeification of contract](https://github.com/Near-University-Tec-de-Tlaxiaco/SistemHuerto/wiki/Codeification-of-contract)
 
-## [Pruebas](https://github.com/Near-University-Tec-de-Tlaxiaco/SistemHuerto/wiki)
+## [Pruebas](https://github.com/Near-University-Tec-de-Tlaxiaco/SistemHuerto/wiki/Pruebas)
 
-## [Conclusion](https://github.com/Near-University-Tec-de-Tlaxiaco/SistemHuerto/wiki)
+## [Conclusion](https://github.com/Near-University-Tec-de-Tlaxiaco/SistemHuerto/wiki/Conclusion)
