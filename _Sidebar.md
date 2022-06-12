@@ -26,7 +26,7 @@
 
 ## **Documento de Arquitectura**
 
-## [Diagrama de clase](https://github.com/Near-University-Tec-de-Tlaxiaco/SistemHuerto/wiki)
+## [Diagrama de clase](https://github.com/Near-University-Tec-de-Tlaxiaco/SistemHuerto/wiki/Diagrama-de-Clases)
 
 ## [Diseño de maqueta](https://github.com/Near-University-Tec-de-Tlaxiaco/SistemHuerto/wiki)
 
