@@ -1,10 +1,10 @@
-## [Home](https://github.com/SistemasTecTlaxiaco/SistemHuerto/wiki)
+## [Home](https://github.com/Near-University-Tec-de-Tlaxiaco/SistemHuerto/wiki)
 
-## [Portada](https://github.com/SistemasTecTlaxiaco/SistemHuerto/wiki/Portada)
+## [Portada](https://github.com/Near-University-Tec-de-Tlaxiaco/SistemHuerto/wiki/Portada)
 
-## [Índice ](https://github.com/SistemasTecTlaxiaco/SistemHuerto/wiki/%C3%8Dndice)
+## [Índice ](https://github.com/Near-University-Tec-de-Tlaxiaco/SistemHuerto/wiki/%C3%8Dndice)
 
-## [Lista de tablas e imágenes](https://github.com/SistemasTecTlaxiaco/SistemHuerto/wiki/Listas-de-Figuras-y-Tablas.)
+## [Lista de tablas e imágenes](https://github.com/Near-University-Tec-de-Tlaxiaco/SistemHuerto/wiki/Listas-de-Figuras-y-Tablas.)
 
 ## [Introducción ](https://github.com/Near-University-Tec-de-Tlaxiaco/SistemHuerto/wiki/Introducci%C3%B3n.)
 
