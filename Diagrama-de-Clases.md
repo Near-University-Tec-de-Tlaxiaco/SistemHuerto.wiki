@@ -1,1 +1,1 @@
-![Diagrama de clases](https://github.com/SistemasTecTlaxiaco/SistemHuerto/blob/main/Imagenes/wiki/Diagrama%20de%20clases.PNG)##
+![Diagrama de clases](https://github.com/SistemasTecTlaxiaco/SistemHuerto/blob/main/Imagenes/wiki/Diagrama%20de%20clases.PNG)
