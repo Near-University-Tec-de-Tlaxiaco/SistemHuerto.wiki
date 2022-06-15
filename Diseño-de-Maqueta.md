@@ -1,5 +1,7 @@
 ![DIseño principal del Mockup](https://github.com/SistemasTecTlaxiaco/SistemHuerto/blob/main/Imagenes/wiki/Mockup.PNG)
 
+![Diseño final mockup](https://github.com/SistemasTecTlaxiaco/SistemHuerto/blob/main/Imagenes/wiki/mockup2.PNG)
+
 **Link del Mockup completo**
 
 
